@@ -52,3 +52,4 @@ npm run demo
 - **依賴：** 無（零依賴）
 - **瀏覽器版：** 純 HTML + CSS + JavaScript，無框架、無外部資源，資料僅在瀏覽器本機處理
 - **輸出格式：** JSON、單頁 HTML 看板
+
