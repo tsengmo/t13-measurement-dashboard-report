@@ -1,0 +1,9 @@
+{
+  "name": "ltc-t13-vitals-dashboard-stats",
+  "version": "1.0.0",
+  "description": "T13 到站量測完成看板、統計分析與白話成效報告系統",
+  "type": "module",
+  "scripts": {
+    "demo": "node scripts/runDemo.js"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "board": [
+    {
+      "caseId": "Case_A01",
+      "status": "已完成",
+      "alertFlag": false,
+      "sbp": 124,
+      "dbp": 76,
+      "temp": 36.4,
+      "detail": "血壓 124/76 mmHg、耳溫 36.4°C"
+    },
+    {
+      "caseId": "Case_A02",
+      "status": "異常待複測",
+      "alertFlag": true,
+      "sbp": 152,
+      "dbp": 88,
+      "temp": 36.6,
+      "detail": "血壓 152/88 mmHg、耳溫 36.6°C（超過護理師設定基準，建議休息 15 分鐘後複測）"
+    },
+    {
+      "caseId": "Case_A03",
+      "status": "已完成",
+      "alertFlag": false,
+      "sbp": 118,
+      "dbp": 72,
+      "temp": 36.2,
+      "detail": "血壓 118/72 mmHg、耳溫 36.2°C"
+    },
+    {
+      "caseId": "Case_A04",
+      "status": "未量測（待補量）",
+      "alertFlag": true,
+      "detail": "尚未收到今日量測數值"
+    },
+    {
+      "caseId": "Case_A05",
+      "status": "未量測（待補量）",
+      "alertFlag": true,
+      "detail": "尚未收到今日量測數值"
+    }
+  ],
+  "report": {
+    "caseId": "Case_A01",
+    "metricName": "每週踏階復健次數",
+    "stats": {
+      "n": 5,
+      "preMean": 23,
+      "preSd": 1.58,
+      "postMean": 31.2,
+      "postSd": 1.92,
+      "change": 8.2,
+      "changePct": 35.7
+    },
+    "plainReportForFamily": "Case_A01 在近期的「每週踏階復健次數」追蹤中（共 5 次紀錄），平均表現從前期的 23 提升至 31.2（變化幅度 +35.7%），顯示長輩在日常活動與復能練習中維持良好參與度。",
+    "plainReportForEvaluation": "【評鑑成效摘要】Case_A01 於 每週踏階復健次數 指標前後測平均由 23 (SD=1.58) 調整為 31.2 (SD=1.92)，變化量 8.2（35.7%），可作為 B2 個案服務計畫與 B17 自我照顧能力促進之量化佐證。",
+    "disclaimer": "本報告為統計趨勢整理與 AI 白話轉譯草稿，僅供追蹤提醒參考，不構成醫療診斷；須由護理師／社工審閱確認。"
+  }
+}
