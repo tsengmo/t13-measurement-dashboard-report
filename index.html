@@ -75,50 +75,67 @@ body{margin:0!important;font-family:"Noto Sans TC","PingFang TC","Microsoft Jhen
 .app-main button{width:100%;margin-bottom:8px}
 }
 </style>
+<style id="inner-icons">
+/* ---- 儀表板內部圖示（inline SVG，離線可用，僅外觀） ---- */
+.ii{display:inline-flex;align-items:center;justify-content:center;flex:none;width:30px;height:30px;border-radius:9px;background:var(--accent-soft,#eef2ff);color:var(--accent,#334155);margin-right:9px;vertical-align:-9px}
+.ii svg{width:19px;height:19px;display:block}
+.app-main h1 .ii,.app-main h2 .ii{width:34px;height:34px;border-radius:10px;vertical-align:-10px}
+.app-main h1 .ii svg,.app-main h2 .ii svg{width:21px;height:21px}
+.app-main h3 .ii{width:28px;height:28px;vertical-align:-8px}
+.app-main button .ii{width:24px;height:24px;border-radius:7px;background:rgba(255,255,255,.2);color:#fff;margin-right:7px;vertical-align:-7px}
+.app-main button .ii svg{width:16px;height:16px}
+.app-main label .ii{width:24px;height:24px;border-radius:7px;margin-right:6px;vertical-align:-7px}
+.app-main label .ii svg{width:15px;height:15px}
+.app-main .stat .ii,.app-main .count .ii{width:32px;height:32px;margin:0 0 6px}
+.app-main .info .ii,.app-main .note .ii{width:26px;height:26px;vertical-align:-8px}
+.app-main .info>div{margin:2px 0}
+.app-main .sub .ii{width:26px;height:26px}
+@media (max-width:640px){.ii{width:27px;height:27px}.app-main h1 .ii,.app-main h2 .ii{width:30px;height:30px}}
+</style>
 </head>
 <body>
 <header class="app-header"><div class="app-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 40h32"/><rect x="12" y="24" width="6" height="14" rx="1"/><rect x="21" y="16" width="6" height="22" rx="1"/><rect x="30" y="20" width="6" height="18" rx="1"/><path d="M13 12l2.5 2.5L21 9"/></svg></div><div class="app-titles"><div class="app-name">T13 量測完成看板與白話成效報告</div><div class="app-sub">115 智慧雨林人才培育計畫 · T13</div></div><span class="app-badge">瀏覽器版 · 離線可用</span></header>
 <main class="app-main">
-<h1>T13 到站量測完成看板與統計白話報告</h1>
+<h1><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15 3.5 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 3.3c0 5.7-8.5 11.2-8.5 11.2z"/><path d="M6 12h3l1.5-3 2 5L14 12h4"/></svg></span>T13 到站量測完成看板與統計白話報告</h1>
 <div class="warn">本報告為統計趨勢整理與白話轉譯草稿，僅供追蹤提醒參考，不構成醫療診斷；須由護理師／社工審閱確認。異常範圍由護理師設定，系統僅提示「待複測」與「趨勢說明」。</div>
-<p class="muted">瀏覽器版：核心邏輯與 <code>src/vitalsDashboard.js</code> 相同，資料僅在瀏覽器本機處理，不會上傳。Node.js 版請執行 <code>node scripts/runDemo.js</code>。</p>
+<p class="muted"><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-7 4 14L16 12h5"/></svg></span>瀏覽器版：核心邏輯與 <code>src/vitalsDashboard.js</code> 相同，資料僅在瀏覽器本機處理，不會上傳。Node.js 版請執行 <code>node scripts/runDemo.js</code>。</p>
 
 <div class="card">
-<h2>1. 今日到站量測完成看板</h2>
+<h2><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15 3.5 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 3.3c0 5.7-8.5 11.2-8.5 11.2z"/><path d="M6 12h3l1.5-3 2 5L14 12h4"/></svg></span>1. 今日到站量測完成看板</h2>
 <p>
-<label>收縮壓上限（mmHg）：<input type="number" id="sbpMax" value="140" /></label>
-<label>耳溫上限（°C）：<input type="number" id="tempMax" value="37.5" step="0.1" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0M9 11h6M9 15h4"/></svg></span>收縮壓上限（mmHg）：<input type="number" id="sbpMax" value="140" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15 3.5 9.3A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8.5 3.3c0 5.7-8.5 11.2-8.5 11.2z"/><path d="M6 12h3l1.5-3 2 5L14 12h4"/></svg></span>耳溫上限（°C）：<input type="number" id="tempMax" value="37.5" step="0.1" /></label>
 <span class="muted">（異常基準由護理師設定）</span>
 </p>
 <table>
 <thead><tr><th>長輩代號</th><th>收縮壓 SBP（mmHg）</th><th>舒張壓 DBP（mmHg）</th><th>耳溫（°C）</th></tr></thead>
 <tbody id="measureInputs"></tbody>
 </table>
-<button id="runBoardBtn">產生看板</button>
-<button id="loadDemoBtn" class="secondary">載入示範資料</button>
-<button id="clearBoardBtn" class="secondary">清除量測值</button>
+<button id="runBoardBtn"><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>產生看板</button>
+<button id="loadDemoBtn" class="secondary"><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg></span>載入示範資料</button>
+<button id="clearBoardBtn" class="secondary"><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></svg></span>清除量測值</button>
 <div id="boardSummary" class="summary"></div>
 <div id="boardOutput"></div>
 </div>
 
 <div class="card">
-<h2>2. 前後測統計與白話成效報告</h2>
+<h2><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/><path d="M4 20h16"/></svg></span>2. 前後測統計與白話成效報告</h2>
 <p>
-<label>長輩代號：<input type="text" id="caseId" value="Case_A01" /></label>
-<label>指標名稱：<input type="text" id="metricName" class="wide" value="每週踏階復健次數" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>長輩代號：<input type="text" id="caseId" value="Case_A01" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/><path d="M4 20h16"/></svg></span>指標名稱：<input type="text" id="metricName" class="wide" value="每週踏階復健次數" /></label>
 </p>
 <p>
-<label>前期數值（以逗號分隔）：<input type="text" id="preValues" class="wide" value="22, 24, 21, 25, 23" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0M9 11h6M9 15h4"/></svg></span>前期數值（以逗號分隔）：<input type="text" id="preValues" class="wide" value="22, 24, 21, 25, 23" /></label>
 </p>
 <p>
-<label>後期數值（以逗號分隔）：<input type="text" id="postValues" class="wide" value="30, 32, 29, 34, 31" /></label>
+<label><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4a3 3 0 0 1 6 0M9 11h6M9 15h4"/></svg></span>後期數值（以逗號分隔）：<input type="text" id="postValues" class="wide" value="30, 32, 29, 34, 31" /></label>
 </p>
-<button id="runReportBtn">產生白話報告</button>
+<button id="runReportBtn"><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>產生白話報告</button>
 <div id="reportOutput"></div>
 </div>
 
 <div class="card">
-<h2>3. 示範匯出資料（2026-12-09）</h2>
+<h2><span class="ii" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg></span>3. 示範匯出資料（2026-12-09）</h2>
 <p class="muted">以下為 <code>data/exports/2026-12-09_T13量測看板與白話報告.json</code> 的內容，隨頁面內嵌，僅供對照。</p>
 <pre id="demoJson"></pre>
 </div>
