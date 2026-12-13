@@ -16,7 +16,7 @@
 | `index.html` | 瀏覽器版：核心邏輯改寫為瀏覽器可直接開啟的互動頁面，可輸入量測值與前後測數據即時產生看板與白話報告，無須 Node.js |
 | `data/exports/2026-12-09_T13量測看板與白話報告.json` | 示範執行產出的看板與白話報告 JSON（2026-12-09） |
 | `data/exports/vitals_dashboard.html` | 示範執行產出的單頁互動式 HTML 量測看板（靜態匯出檔，由 `buildDashboardHtml` 產生） |
-| `docs/程式及步驟.docx` | 原始程式及步驟說明文件 |
+| `docs/程式及步驟.md` | 原始程式及步驟說明文件 |
 
 ## 使用方式 / 安裝步驟
 
