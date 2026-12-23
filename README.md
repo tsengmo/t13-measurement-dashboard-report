@@ -53,3 +53,7 @@ npm run demo
 - **瀏覽器版：** 純 HTML + CSS + JavaScript，無框架、無外部資源，資料僅在瀏覽器本機處理
 - **輸出格式：** JSON、單頁 HTML 看板
 
+## 展示與下載
+
+- 線上展示（GitHub Pages）：https://tsengmo.github.io/t13-measurement-dashboard-report/
+- 下載最新版（APK／EXE）：https://github.com/tsengmo/t13-measurement-dashboard-report/releases/latest
